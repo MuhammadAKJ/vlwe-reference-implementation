@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vlwe-reference-implementation"
+version = "0.1.0"
+description = "A reference implementation of a Variety-Learning With Errors public-key cryptosystem"
+readme = "README.md"
+requires-python = ">=3.14"
+license = "LicenseRef-MIT-NC"
+dependencies = [
+    "numpy",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.14",
+]
+
+[tool.setuptools]
+py-modules = [
+    "vlwe_reference_implementation",
+    "vlwe_ntt_reference_implementation",
+    "noise_simulation",
+]

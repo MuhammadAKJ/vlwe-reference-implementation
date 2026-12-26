@@ -216,5 +216,5 @@ parameter, or numerical change.
 
 ## License
 
-No license is currently specified in this repository. Add a license before
-redistributing or using this code outside an internal research context.
+This project is licensed under the MIT-NC License. Commercial use is
+prohibited. See [LICENSE](LICENSE) for details.
